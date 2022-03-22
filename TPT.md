@@ -21,4 +21,7 @@ I also tend to play video games a lot, though not nearly as much as the person d
 1. A crowdsourcing idea in CSP may be to see how people felt about the class or something about their favorite part of the class. This would allow others and the teachers to see what should be done more in the class. Another idea is that maybe all of the students are given a problem, and all are to independently solve it. This would allow everyone to see solutions to a computing problem that others may have never thought of.
 
 2. Del Norte crowdsourcing can be done with a survey possibly asking them about their classes. This would allow many people to put in their opinions about a certain class, helping other students decide if they would want to take it or not. Crowdsourcing would help any project, with possible opinions and suggestions about features in a website.
+
+## 5.5
+1. The creative commons license basically means that you don't have copyright over it and allows anyone to use it. This makes sense for our project because we don't care that much about people looking at our code or using it.
  
